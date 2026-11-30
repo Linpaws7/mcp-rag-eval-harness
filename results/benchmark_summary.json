@@ -1,0 +1,35 @@
+[
+  {
+    "strategy": "baseline_unbounded",
+    "total_queries": 500,
+    "success_rate": 91.8,
+    "recall_at_5": 94.0,
+    "context_overflow_rate": 51.8,
+    "p50_latency_ms": 104.19,
+    "p95_latency_ms": 332.39,
+    "p99_latency_ms": 541.54,
+    "avg_tokens_used": 7540.1
+  },
+  {
+    "strategy": "strict_timeout_only",
+    "total_queries": 500,
+    "success_rate": 91.8,
+    "recall_at_5": 94.0,
+    "context_overflow_rate": 0.0,
+    "p50_latency_ms": 104.19,
+    "p95_latency_ms": 332.39,
+    "p99_latency_ms": 541.54,
+    "avg_tokens_used": 4319.3
+  },
+  {
+    "strategy": "budgeted_adaptive_mcp",
+    "total_queries": 500,
+    "success_rate": 100.0,
+    "recall_at_5": 93.3,
+    "context_overflow_rate": 0.0,
+    "p50_latency_ms": 107.66,
+    "p95_latency_ms": 366.73,
+    "p99_latency_ms": 553.07,
+    "avg_tokens_used": 3187.4
+  }
+]
