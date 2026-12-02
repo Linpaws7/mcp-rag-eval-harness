@@ -1,0 +1,1442 @@
+[
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 1210.97,
+    "tokens": 3268,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 1435.43,
+    "tokens": 3267,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 1581.39,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 1587.38,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 1471.96,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 1595.6,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 1533.27,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 1737.99,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 1365.09,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 2115.36,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 1225.38,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 1635.8,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 1388.94,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 1786.15,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 1221.99,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 1339.23,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 1625.01,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 1431.23,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 1331.59,
+    "tokens": 3275,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "baseline_unbounded",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 1414.11,
+    "tokens": 3272,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 1344.82,
+    "tokens": 234,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 1258.87,
+    "tokens": 234,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 2014.49,
+    "tokens": 233,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 1632.49,
+    "tokens": 233,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 1134.5,
+    "tokens": 236,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 1531.39,
+    "tokens": 233,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 1426.14,
+    "tokens": 233,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 1433.87,
+    "tokens": 233,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 1590.11,
+    "tokens": 236,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 1271.49,
+    "tokens": 233,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 1636.03,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 1637.45,
+    "tokens": 236,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 1493.85,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 1369.25,
+    "tokens": 236,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 1390.9,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 1612.43,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 1396.62,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 1224.86,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 1328.53,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 1274.37,
+    "tokens": 237,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 4594.08,
+    "tokens": 3340,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 2521.13,
+    "tokens": 3326,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 3034.49,
+    "tokens": 3341,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 3106.31,
+    "tokens": 3341,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 2864.94,
+    "tokens": 3341,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 3069.37,
+    "tokens": 3333,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 2663.37,
+    "tokens": 3341,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 3073.6,
+    "tokens": 3341,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 3001.75,
+    "tokens": 3341,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 3046.29,
+    "tokens": 3340,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 2527.86,
+    "tokens": 3345,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 2886.45,
+    "tokens": 3349,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 3050.81,
+    "tokens": 3348,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 2744.38,
+    "tokens": 3349,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 2771.75,
+    "tokens": 3349,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 3298.75,
+    "tokens": 3349,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 2748.59,
+    "tokens": 3345,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 2902.6,
+    "tokens": 3345,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 2835.3,
+    "tokens": 3345,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 2549.61,
+    "tokens": 3341,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 2028.42,
+    "tokens": 283,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 2286.04,
+    "tokens": 284,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 2434.72,
+    "tokens": 295,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 2144.36,
+    "tokens": 283,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 2055.47,
+    "tokens": 284,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 2141.87,
+    "tokens": 284,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 2287.45,
+    "tokens": 295,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 2614.49,
+    "tokens": 300,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 2966.7,
+    "tokens": 295,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 2457.11,
+    "tokens": 293,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 2367.19,
+    "tokens": 303,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 2019.73,
+    "tokens": 287,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 2713.78,
+    "tokens": 296,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 2306.39,
+    "tokens": 296,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 2257.1,
+    "tokens": 298,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 4289.01,
+    "tokens": 296,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 2388.93,
+    "tokens": 296,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 3033.64,
+    "tokens": 296,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 2814.09,
+    "tokens": 298,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen-2.5-72b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 2288.5,
+    "tokens": 296,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 646.34,
+    "tokens": 3320,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 604.85,
+    "tokens": 3353,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 617.68,
+    "tokens": 3319,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 613.58,
+    "tokens": 3319,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 585.7,
+    "tokens": 3319,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 647.27,
+    "tokens": 3319,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 883.41,
+    "tokens": 3334,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 654.47,
+    "tokens": 3337,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 622.33,
+    "tokens": 3337,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 574.67,
+    "tokens": 3334,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 668.08,
+    "tokens": 3334,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 691.05,
+    "tokens": 3332,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 725.26,
+    "tokens": 3325,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 649.06,
+    "tokens": 3314,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 1021.41,
+    "tokens": 3334,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 815.86,
+    "tokens": 3329,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 816.84,
+    "tokens": 3304,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 1078.17,
+    "tokens": 3313,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 608.63,
+    "tokens": 3309,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "baseline_unbounded",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 635.24,
+    "tokens": 3313,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 400.3,
+    "tokens": 268,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 434.02,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 406.69,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 305.48,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 393.52,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 385.32,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 335.58,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 407.67,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 405.07,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 336.53,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 340.69,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 407.6,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 359.86,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 366.07,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 317.42,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 414.35,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 472.8,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 362.99,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 348.01,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 405.87,
+    "tokens": 267,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 2568.88,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 2250.3,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 2662.73,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 2554.12,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 2365.99,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 2158.31,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 2231.66,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 2381.73,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 2355.53,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 2077.61,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 2161.08,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 1993.23,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 2270.05,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 2311.16,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 2125.14,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 2299.78,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 2457.57,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 2017.37,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 2338.38,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "baseline_unbounded",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 2067.57,
+    "tokens": 7436,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 0,
+    "success": true,
+    "latency_ms": 1732.14,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 1,
+    "success": true,
+    "latency_ms": 2154.57,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 2,
+    "success": true,
+    "latency_ms": 1635.18,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 3,
+    "success": true,
+    "latency_ms": 2042.66,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 4,
+    "success": true,
+    "latency_ms": 1636.23,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 5,
+    "success": true,
+    "latency_ms": 1528.17,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 6,
+    "success": true,
+    "latency_ms": 1535.26,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 7,
+    "success": true,
+    "latency_ms": 1839.84,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 8,
+    "success": true,
+    "latency_ms": 1945.95,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 9,
+    "success": true,
+    "latency_ms": 1844.09,
+    "tokens": 481,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 10,
+    "success": true,
+    "latency_ms": 1836.49,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 11,
+    "success": true,
+    "latency_ms": 2455.85,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 12,
+    "success": true,
+    "latency_ms": 1815.74,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 13,
+    "success": true,
+    "latency_ms": 2091.94,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 14,
+    "success": true,
+    "latency_ms": 1916.7,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 15,
+    "success": true,
+    "latency_ms": 2157.58,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 16,
+    "success": true,
+    "latency_ms": 1737.16,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 17,
+    "success": true,
+    "latency_ms": 1944.39,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 18,
+    "success": true,
+    "latency_ms": 1750.62,
+    "tokens": 478,
+    "error": null
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "strategy": "budgeted_adaptive_mcp",
+    "query_id": 19,
+    "success": true,
+    "latency_ms": 1934.56,
+    "tokens": 478,
+    "error": null
+  }
+]
